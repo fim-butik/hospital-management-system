@@ -1,0 +1,15 @@
+out/
+bin/
+target/
+*.class
+*.dat
+*.bak
+*.ser
+sources.txt
+.idea/
+.vscode/
+.classpath
+.project
+.settings/
+.DS_Store
+Thumbs.db
